@@ -1,0 +1,6 @@
+{
+  "name": "Career Portfolio Website",
+  "description": "An elegant modern full-stack career portfolio website with an integrated Gemini AI Conversational Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
